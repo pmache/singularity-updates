@@ -1,6 +1,6 @@
 # Releases of SingularityOS
 
-The present release is Beta 1 of version 1.0, a test version. An installed system gets them by itself: it looks once a day and asks before it installs (Control panel, Updates).
+The present release is Beta 1 of version 1.0, build 1039, a test version. An installed system gets them by itself: it looks once a day and asks before it installs (Control panel, Updates).
 For the first start there is an image for a USB stick.
 
 | File | What it is |
