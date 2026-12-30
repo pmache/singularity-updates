@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>SingularityOS po polsku</title>
+<meta name="claude:search" content="Strona SingularityOS, hobbystycznego systemu operacyjnego na 32-bitowe PC z własnym jądrem. Pokazuje uruchamiane programy, zrzuty ekranu, sprawdzony sprzęt, paczki i pobieranie bety. Wygląda jak firmowe strony z początku lat 2000, z niebieskim nagłówkiem, czarnym paskiem i szarym menu po lewej.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mały system operacyjny na PC z własnym jądrem. Uruchamia programy dla DOS-a, Windows, OS/2 i klasycznego Mac OS.">
+<link rel="icon" href="img/logo-32.png">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<header class="head">
+ <div class="top"><a href="https://github.com/pmache/singularity-updates/releases/latest">Wszystkie wydania</a><i>|</i><a href="#licences">Licencje</a><i>|</i><a href="index.html" lang="en">English</a></div>
+ <a class="brand" href="#welcome"><img src="img/name.svg" alt="SingularityOS" width="179" height="25"></a>
+ <nav class="bar" aria-label="Skróty"><a href="#welcome">Strona główna</a><i>|</i><a href="#download">Pobieranie</a><i>|</i><a href="#packages">Paczki</a><i>|</i><a href="#programs">Programy</a><i>|</i><a href="#hardware">Sprzęt</a></nav>
+</header>
+<div class="body">
+<nav class="side" aria-label="Strony">
+ <form id="find"><label for="q">Szukaj</label><input id="q" type="text" autocomplete="off"><button>OK</button></form>
+ <h2>Zdobądź system</h2>
+ <ul><li><a href="#welcome">Strona główna</a></li><li><a href="#download">Pobierz i uruchom</a></li><li><a href="#packages">Paczki</a></li></ul>
+ <h2>O systemie</h2>
+ <ul><li><a href="#programs">Programy innych systemów</a></li><li><a href="#desktop">Pulpit i motywy</a></li><li><a href="#included">Co jest w zestawie</a></li><li><a href="#hardware">Sprawdzony sprzęt</a></li><li><a href="#inside">Jak jest zbudowany</a></li></ul>
+ <h2>Informacje</h2>
+ <ul><li><a href="#road">Droga do 1.0</a></li><li><a href="#licences">Licencje</a></li></ul>
+</nav>
+<main>
+
+<section class="pane" id="welcome"><h1 class="hid">SingularityOS</h1><div class="cols">
+ <div class="mid">
+  <div class="ad"><b>Beta 1 już jest.</b><div><img src="img/logo.png" alt="" width="40" height="40"><a href="#download">Pobierz obraz<br>na pendrive.</a><a href="#desktop">Obejrzyj<br>pulpit.</a></div></div>
+  <div class="story"><a href="#desktop"><img src="img/desktop.webp" width="1440" height="900" alt="Pulpit z menedżerem plików, notatkami i kalkulatorem"></a><h2><a href="#inside">Mały system z własnym jądrem.</a></h2><p>Wygląda jak klasyczny Windows, a obsługuje się go jak Mac OS 9.</p></div>
+  <div class="story"><h2><a href="#programs">Masz stare programy?</a></h2><p>Uruchamia programy dla DOS-a, Windows, OS/2 i klasycznego Maca, obok siebie.</p></div>
+  <div class="story"><h2><a href="#included">Pisz własne.</a></h2><p>W Workshopie rysujesz okno, dodajesz kod w C albo Pascalu i uruchamiasz, w samym systemie.</p></div>
+  <div class="story"><h2><a href="#road">Co dalej?</a></h2><p>Beta 2 przyniesie instalator na dysk komputera. Zobacz drogę do 1.0.</p></div>
+ </div>
+ <div class="right">
+  <div class="help"><img src="img/logo-32.png" alt="" width="32" height="32"><a href="#hardware">Wersja testowa: czy ruszy na moim PC?</a></div>
+  <h2>Aktualności</h2>
+  <ul>
+   <li><a href="#hardware">Pierwszy prawdziwy komputer.</a><br>ThinkPad E550 ruszył z pendrive’a 29 grudnia.</li>
+   <li><a href="https://github.com/pmache/singularity-updates/releases/latest">Build 1179.</a><br>Najnowsza Beta 1, z 27 grudnia.</li>
+   <li><a href="#desktop">Siedem motywów.</a><br>Albo ułóż własny.</li>
+  </ul>
+  <a class="more" href="https://github.com/pmache/singularity-updates/releases/latest">Więcej</a>
+  <h2>Pobieranie</h2>
+  <ul>
+   <li><a href="#packages">Programy Windows.</a><br>16 i 32 bity, przez Wine.</li>
+   <li><a href="#packages">Doom.</a><br>Z wolnymi poziomami Freedoom.</li>
+  </ul>
+  <a class="more" href="#packages">Więcej do pobrania</a>
+ </div></div>
+ <p class="upd">Ostatnia zmiana: środa, 30 grudnia 2026</p>
+</section>
+
+<section class="pane" id="download">
+ <h2>Pobierz i uruchom</h2>
+ <p>System działa z pendrive’a i nie rusza dysków komputera.</p>
+ <div class="pack">
+   <div><div><b>SingularityOS 1.0 Beta 1, build 1179</b><p>Obraz na pendrive, 27 grudnia 2026. Dla BIOS-u i UEFI.</p><small>Rozmiar: 104 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/singularity.img.gz">Pobierz</a></span></div>
+ </div>
+ <ol class="steps">
+  <li>Zapisz <code>singularity.img.gz</code> na pendrive, na przykład Rufusem albo programem balenaEtcher.</li>
+  <li>Wyłącz Secure Boot i uruchom komputer z pendrive’a. Do maszyny wirtualnej rozpakuj obraz i podłącz go jako dysk.</li>
+  <li>Dodatkowe programy są na pendrivie, w folderze <code>Ports</code>. Instaluje się je dwuklikiem.</li>
+ </ol>
+ <p class="note"><b>Uwaga</b> Zapis obrazu kasuje cały pendrive. Najpierw skopiuj z niego swoje pliki.</p>
+ <h3>Późniejsze aktualizacje</h3>
+ <p>System raz dziennie szuka nowej wersji i pyta, zanim ją zainstaluje. Przyjmuje tylko aktualizacje z właściwym podpisem.</p>
+ <h3>Sprawdź plik</h3>
+ <p>SHA-256: <code>7e922d61cb751302c02a66fe9bec5eee6322a376967c9ccd4fc8dafc50fe277b</code></p>
+ <a class="go" href="https://github.com/pmache/singularity-updates/releases/latest">Zmiany, źródła i wszystkie pliki tego wydania</a>
+</section>
+
+<section class="pane" id="packages">
+ <h2>Wybierz dodatkowe paczki</h2>
+ <p>Obraz na pendrive już je ma, w folderze <code>Ports</code>. W systemie kliknij paczkę dwa razy, żeby ją zainstalować.</p>
+ <div class="pack">
+   <div><div><b>Programy Windows</b><p>16 i 32 bity, przez Wine 11.0.</p><small>Rozmiar: 24 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/windows.zip">Pobierz</a></span></div>
+   <div><div><b>Programy klasycznego Maca</b><p>68k i PowerPC, przez Systemless.</p><small>Rozmiar: 8,4 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/systemless.zip">Pobierz</a></span></div>
+   <div><div><b>Workshop</b><p>Projektowanie okien i pisanie programów w C.</p><small>Rozmiar: 1,3 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/workshop.zip">Pobierz</a></span></div>
+   <div><div><b>Free Pascal</b><p>Kompilator Pascala do Workshopa.</p><small>Rozmiar: 4,1 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/pascal.zip">Pobierz</a></span></div>
+   <div><div><b>Doom</b><p>Z wolnymi poziomami Freedoom.</p><small>Rozmiar: 5,2 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/doom.zip">Pobierz</a></span></div>
+   <div><div><b>emx 0.9d</b><p>Biblioteki, których szuka wiele programów OS/2.</p><small>Rozmiar: 0,3 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/emx.zip">Pobierz</a></span></div>
+   <div><div><b>SDK 3</b><p>Do pisania programów na Linuksie. Na Windows i macOS jeszcze niepróbowane. Licencja MIT.</p><small>Rozmiar: 2,6 MB</small></div><span><a class="btn" href="https://github.com/pmache/singularity-updates/releases/latest/download/singularity-sdk-3.tar.gz">Pobierz</a></span></div>
+ </div>
+</section>
+
+<section class="pane" id="programs">
+ <h2>Programy innych systemów</h2>
+ <p>Ich okna stoją obok okien systemu, a menu mają w pasku na górze ekranu. Kopie oryginalnych systemów nie są potrzebne.</p>
+  <div class="item"><div class="pic"><img src="img/dos.webp" width="648" height="429" loading="lazy" alt="Gra w labiryncie dla DOS-a"><a class="big" href="img/dos.webp">Większy obraz</a></div><div><h3>DOS</h3><p>Działa wprost na procesorze, z FreeDOS. Część systemu.</p></div></div>
+  <div class="item"><div class="pic"><img src="img/windows.webp" width="1024" height="768" loading="lazy" alt="Notepad++ z otwartym menu"><a class="big" href="img/windows.webp">Większy obraz</a></div><div><h3>Windows, 16 i 32 bity</h3><p>Wine 11.0, jako paczka. W Notepad++ 8.6.9 da się pisać i zapisywać.</p><p>Nie ma Direct3D, OpenGL ani drukowania.</p></div></div>
+  <div class="item"><div class="pic"><img src="img/os2.webp" width="1024" height="768" loading="lazy" alt="Open Watcom dla OS/2"><a class="big" href="img/os2.webp">Większy obraz</a></div><div><h3>OS/2, 16 i 32 bity</h3><p>Programy tekstowe i okienkowe. Na obrazku Open Watcom właśnie skompilował program. Część systemu, oparta na 2ine.</p></div></div>
+  <div class="item"><div class="pic"><img src="img/mac.webp" width="1024" height="768" loading="lazy" alt="PlayerPRO dla klasycznego Maca"><a class="big" href="img/mac.webp">Większy obraz</a></div><div><h3>Klasyczny Mac OS, 68k i PowerPC</h3><p>Systemless, jako paczka. Procesor jest emulowany. PlayerPRO 5.9.8 i Audacity 1.0.0 grają.</p></div></div>
+ <p class="note"><b>Uwaga</b> Nie każdy program działa, a otwarte okno nie znaczy jeszcze, że działa cały. Programy 64-bitowe się nie uruchamiają.</p>
+</section>
+
+<section class="pane" id="desktop">
+ <h2>Pulpit i motywy</h2>
+ <p>Start, menu i zegar są na górze. Dolny pasek mieści otwarte okna, cztery pulpity i drobne ustawienia. Jest siedem motywów, a własny można ułożyć samemu.</p>
+ <ul class="grid">
+  <li><img src="img/theme-moon.webp" width="640" height="480" loading="lazy" alt=""><span>Klasyczny</span></li>
+  <li><img src="img/theme-platinum.webp" width="640" height="480" loading="lazy" alt=""><span>Platyna</span></li>
+  <li><img src="img/theme-black-hole.webp" width="640" height="480" loading="lazy" alt=""><span>Czarna dziura</span></li>
+  <li><img src="img/theme-hills.webp" width="640" height="480" loading="lazy" alt=""><span>Wzgórza</span></li>
+  <li><img src="img/theme-sunset.webp" width="640" height="480" loading="lazy" alt=""><span>Zachód słońca</span></li>
+  <li><img src="img/theme-waves.webp" width="640" height="480" loading="lazy" alt=""><span>Fale</span></li>
+  <li><img src="img/theme-contrast.webp" width="640" height="480" loading="lazy" alt=""><span>Duży kontrast</span></li>
+  <li><img src="img/theme-meadow.webp" width="640" height="480" loading="lazy" alt=""><span>Klasyczny, tapeta Łąka</span></li>
+ </ul>
+</section>
+
+<section class="pane" id="included">
+ <h2>Co jest w zestawie</h2>
+  <div class="item"><div class="pic"><img src="img/browser.webp" width="868" height="610" loading="lazy" alt="Przeglądarka"><a class="big" href="img/browser.webp">Większy obraz</a></div><div><h3>Przeglądarka</h3><p>Dwa silniki: Gecko do nowych stron i lekki LibWeb. Otwiera też Gopher, Gemini, Spartan i Finger.</p><p>Filmy H.264 i dźwięk AAC nie działają, a bardzo duża strona potrafi zatrzymać silnik.</p></div></div>
+  <div class="item"><div class="pic"><img src="img/panel.webp" width="1024" height="768" loading="lazy" alt="Panel sterowania"><a class="big" href="img/panel.webp">Większy obraz</a></div><div><h3>Panel sterowania</h3><p>25 apletów, konta z ekranem logowania, menedżer zadań oraz narzędzie, które formatuje dyski i robi startowe pendrive’y z opcjami jak w Rufusie.</p></div></div>
+  <div class="item"><div class="pic"><img src="img/workshop.webp" width="1024" height="768" loading="lazy" alt="Workshop"><a class="big" href="img/workshop.webp">Większy obraz</a></div><div><h3>Workshop (paczka)</h3><p>Rysujesz okno, klikasz dwa razy przycisk, piszesz kod w C albo Pascalu i uruchamiasz, wszystko w samym systemie.</p></div></div>
+  <div class="item"><div class="pic"><img src="img/singnet.webp" width="1280" height="450" loading="lazy" alt="Dwa komputery piszą do siebie"><a class="big" href="img/singnet.webp">Większy obraz</a></div><div><h3>SingNet</h3><p>Komputery z SingularityOS na jednym kablu same się znajdują, a potem piszą, wysyłają pliki i udostępniają folder, zawsze z szyfrowaniem.</p><p>Domyślnie wyłączona. Nie działa przez internet i nikt spoza projektu jej nie sprawdzał.</p></div></div>
+ <h3>W systemie są też</h3>
+ <p>Menedżer plików z podglądem, aliasami, etykietami i archiwami 7-Zip otwieranymi jak foldery. Edytor tekstu, notatki Markdown, rysowanie, kalkulator, obrazy, odtwarzacz muzyki, nagrywanie dźwięku i terminal. Po angielsku i po polsku.</p>
+</section>
+
+<section class="pane" id="hardware">
+ <h2>Sprawdzony sprzęt</h2>
+ <p>Prawie wszystko było próbowane tylko w maszynach wirtualnych, głównie w QEMU, krótko w VMware. Na prawdziwym komputerze system ruszył pierwszy raz 29 grudnia 2026.</p>
+ <h3>Lenovo ThinkPad E550, z pendrive’a, UEFI</h3>
+ <dl>
+   <div><dt>Obraz</dt><dd class="yes">1920x1080</dd></div>
+   <div><dt>Klawiatura, touchpad</dt><dd class="yes">działają</dd></div>
+   <div><dt>Dźwięk</dt><dd class="yes">wbudowane głośniki</dd></div>
+   <div><dt>Procesory</dt><dd class="yes">używa 4</dd></div>
+   <div><dt>Sieć na kablu</dt><dd class="no">sterownik jest, jeszcze na nim niepróbowany</dd></div>
+   <div><dt>Wi-Fi</dt><dd class="no">brak sterownika</dd></div>
+  </dl>
+ <p class="note"><b>Uwaga</b> Potrzebne były poprawki nowsze niż build 1179. Do następnego wydania na podobnych laptopach mogą zawodzić klawiatura, touchpad i dźwięk.</p>
+ <h3>Wymagania</h3>
+ <dl>
+   <div><dt>Procesor</dt><dd>PC x86. 64-bitowe też działają, w trybie 32-bitowym.</dd></div>
+   <div><dt>Pamięć</dt><dd>256 MB, a 512 MB dla przeglądarki z Gecko. System używa do 3,5 GB.</dd></div>
+   <div><dt>Start</dt><dd>BIOS lub UEFI, z wyłączonym Secure Boot</dd></div>
+  </dl>
+ <h3>Sterowniki, sprawdzone na emulowanych urządzeniach albo ich modelach</h3>
+ <dl>
+   <div><dt>Dyski</dt><dd>IDE, SATA (AHCI), NVMe</dd></div>
+   <div><dt>USB</dt><dd>od 1.1 do 3 (UHCI, OHCI, EHCI, xHCI)</dd></div>
+   <div><dt>Sieć</dt><dd>Intel PRO/1000, Realtek 8139 i 8168, DEC 21140 i 21143</dd></div>
+   <div><dt>Dźwięk</dt><dd>AC’97, HD Audio, USB</dd></div>
+  </dl>
+</section>
+
+<section class="pane" id="inside">
+ <h2>Jak jest zbudowany</h2>
+ <p>Jądro jest małe: procesy, wątki, pamięć i komunikaty. Dyski, systemy plików, sieć, dźwięk, USB i pulpit to zwykłe programy poza nim. Gdy któryś padnie, system może uruchomić go ponownie.</p>
+ <div class="arch">
+  <div class="lay apps"><h4>Programy</h4><ul><li><b>Własne (.sng)</b>pliki, edytor, odtwarzacz, przeglądarka</li><li><b>DOS</b>dos.sng, FreeDOS</li><li><b>OS/2</b>os2.sng, 2ine</li><li><b>Windows</b>Wine 11.0</li><li><b>Mac OS</b>Systemless</li></ul></div>
+  <p class="via">typowane komunikaty, wspólna pamięć</p>
+  <div class="lay serv"><h4>Usługi</h4><ul><li><b>init.sng</b>uruchamia i pilnuje reszty</li><li><b>desktop.sng</b>okna, pasek, ekran</li><li><b>filesystem.sng</b>FAT, exFAT</li><li><b>volume.sng</b>ext, NTFS, btrfs, ZFS</li><li><b>accounts.sng</b>konta i hasła</li><li><b>objectstore.sng</b>grupy plików</li></ul></div>
+  <p class="via">typowane komunikaty, bufory zmieniające właściciela</p>
+  <div class="lay driv"><h4>Sterowniki</h4><ul><li><b>storage.sng</b>IDE, SATA, NVMe</li><li><b>usb.sng</b>UHCI, OHCI, EHCI, xHCI</li><li><b>network.sng</b>karty i TCP/IP (lwIP)</li><li><b>sound.sng</b>karty i mikser</li><li><b>input.sng</b>klawiatura, mysz</li><li><b>drivers.sng</b>sterowniki z plików</li></ul></div>
+  <p class="ring"><span>Ring 3</span><b>wywołania systemowe</b><span>Ring 0</span></p>
+  <div class="lay kern"><h4>Jądro</h4><ul><li><b>Planista</b>wątki, 32 poziomy</li><li><b>Pamięć</b>strony, kopiowanie przy zapisie</li><li><b>Komunikaty</b>kontrakty, bufory</li><li><b>Uprawnienia</b>kto czego może dotknąć</li><li><b>Przerwania, PCI</b>APIC, MSI, ACPI</li></ul></div>
+  <div class="lay hard"><h4>Sprzęt</h4><ul><li><b>Procesory</b>x86, od 1 do 16</li><li><b>Pamięć</b>do 3,5 GB</li><li><b>Urządzenia</b>PCI, USB</li></ul></div>
+ </div>
+ <p class="cap">W Ring 0 działa tylko jądro. Wszystko nad czarną linią to programy z osobną pamięcią.</p>
+
+ <h3>Jak czyta się plik bez kopiowania</h3>
+ <ol class="flow">
+  <li><b>Program</b>tworzy pusty bufor i oddaje go razem z pytaniem</li>
+  <li><b>filesystem.sng</b>znajduje miejsce pliku na dysku i podaje bufor dalej</li>
+  <li><b>storage.sng</b>czyta z dysku wprost do bufora</li>
+  <li><b>Program</b>dostaje te same strony z powrotem, już pełne</li>
+ </ol>
+ <p>Bufor ma zawsze jednego właściciela. Jądro zabiera strony nadawcy, zanim da je odbiorcy, więc nikt nie zmieni danych po drodze. Tak działają duże odczyty; zapis idzie przez wspólną pamięć.</p>
+
+ <h3>Jądro</h3>
+ <dl>
+   <div><dt>Napisane w</dt><dd>C++17 i NASM, około 18 000 linii</dd></div>
+   <div><dt>Procesory</dt><dd>Do 16. Programy działają na wszystkich naraz, a jedna blokada wpuszcza do jądra jeden procesor na raz</dd></div>
+   <div><dt>Planista</dt><dd>32 poziomy, tury po 20 ms, dla aktywnego okna 60 ms. Dźwięk może zarezerwować czas w każdym okresie</dd></div>
+   <div><dt>Pamięć</dt><dd>Osobna dla każdego programu. Strony po 4 KB, przydzielane przy pierwszym użyciu, a po fork() kopiowane dopiero przy zapisie</dd></div>
+   <div><dt>Komunikaty</dt><dd>Do 128 bajtów. Jądro sprawdza typ i rozmiar z kontraktem usługi. Większe dane idą przez wspólną pamięć albo bufory do 32 MB</dd></div>
+   <div><dt>Uprawnienia</dt><dd>Porty, rejestry, przerwania i DMA tylko dla programu, który je dostał. Po ekranie rysują tylko pulpit i ekran logowania</dd></div>
+  </dl>
+
+ <h3>Adresy, które widzi program</h3>
+ <dl class="map">
+   <div><dt>0xC0000000</dt><dd>Stos, tuż pod tym adresem</dd></div>
+   <div><dt>0xB8000000</dt><dd>Rejestry urządzeń, dla sterowników</dd></div>
+   <div><dt>0xB0000000</dt><dd>Obraz ekranu, dla pulpitu</dd></div>
+   <div><dt>0x80000000</dt><dd>Wspólna pamięć i bufory</dd></div>
+   <div><dt>0x40000000</dt><dd>Program, jego sterta i obszary (1 GB)</dd></div>
+   <div><dt>0x00000000</dt><dd>Jądro (1 GB), zamknięte dla programów</dd></div>
+  </dl>
+
+ <h3>Od włączenia do pulpitu</h3>
+ <ol class="steps">
+  <li>BIOS lub UEFI uruchamia GRUB-a. Ten wybiera jedno z dwóch miejsc na system, <code>/boot/a</code> albo <code>/boot/b</code>, i wczytuje jądro z archiwum programów.</li>
+  <li>Jądro przygotowuje pamięć, przerwania i procesory, a potem uruchamia <code>init.sng</code>, który rozdaje usługom uprawnienia.</li>
+  <li>Dysk albo pendrive jest sprawdzany, a po zaniku prądu naprawiany. Potem rusza system plików.</li>
+  <li>Dalej ruszają konta i pulpit. Usługa, która padnie, startuje od nowa, a gdy pada wciąż, to z coraz dłuższymi przerwami.</li>
+  <li>Po aktualizacji nowa wersja musi przepracować 20 sekund. Jeśli jej jądro wcześniej stanie, następny start to stara wersja.</li>
+ </ol>
+
+ <h3>Programy innych systemów</h3>
+ <dl>
+   <div><dt>DOS</dt><dd>Na procesorze, w trybie wirtualnym 8086, a w chronionym przez DPMI. W środku FreeDOS, karta VGA i Sound Blaster 16 zrobione programowo</dd></div>
+   <div><dt>OS/2</dt><dd>Na procesorze, we własnych segmentach. Na wywołania odpowiada 2ine, rozwinięte przez nas</dd></div>
+   <div><dt>Windows</dt><dd>Na procesorze. Na wywołania odpowiada Wine 11.0</dd></div>
+   <div><dt>Klasyczny Mac OS</dt><dd>Procesor 68k albo PowerPC emuluje Systemless</dd></div>
+   <div><dt>Linux</dt><dd>Tylko po zbudowaniu ze źródeł, z biblioteką C musl. Na wywołania Linuksa odpowiada kod w samym programie, nie jądro</dd></div>
+  </dl>
+
+ <h3>Dyski i sterowniki</h3>
+ <dl>
+   <div><dt>Czyta i zapisuje</dt><dd>FAT12, FAT16, FAT32, exFAT, ext2, ext3, ext4, NTFS, HPFS, btrfs, ZFS</dd></div>
+   <div><dt>Tylko czyta</dt><dd>ReFS</dd></div>
+   <div><dt>Po zaniku prądu</dt><dd>Dziennik zapisów; przy następnym starcie system sprawdza swój dysk i go naprawia</dd></div>
+   <div><dt>Sterowniki</dt><dd>W systemie albo instalowane jak programy. Każdy dostaje tylko rejestry i przerwanie swojego urządzenia</dd></div>
+   <div><dt>Ograniczenie</dt><dd>Bez IOMMU: urządzenie nadal może pisać po całej pamięci, więc sterownikowi trzeba ufać</dd></div>
+  </dl>
+ <p>Pomysł na izolowane procesy i typowane komunikaty pochodzi z badawczych systemów Microsoftu, Singularity i Midori. Kod nie jest ich.</p>
+</section>
+
+<section class="pane" id="road">
+ <h2>Droga do 1.0</h2>
+ <p>Wciąż brakuje instalatora na dysk komputera, Wi-Fi, drukowania, usypiania i wersji 64-bitowej, planowanej po 1.0.</p>
+ <dl>
+   <div><dt>Beta 1</dt><dd class="yes">Już jest</dd></div>
+   <div><dt>Beta 2</dt><dd>Instalator na dysk komputera i więcej sterowników</dd></div>
+   <div><dt>Beta 3</dt><dd>Nowy silnik motywów. Ostatnia beta z nowościami</dd></div>
+   <div><dt>RC1</dt><dd>Tylko poprawki. Ma działać kilka dni bez awarii i utraty danych</dd></div>
+   <div><dt>1.0</dt><dd>Gotowa wersja</dd></div>
+  </dl>
+</section>
+
+<section class="pane" id="licences">
+ <h2>Licencje</h2>
+ <p>SDK jest na licencji MIT. Sam system nie ma jeszcze licencji. Wine, Gecko, FreeDOS, 7-Zip, lwIP i inne projekty mają własne, a wymagane przez nie źródła są przy każdym wydaniu.</p>
+ <a class="go" href="https://github.com/pmache/singularity-updates/releases/latest/download/licences.txt">Przeczytaj licences.txt</a>
+ <h3>Nazwy</h3>
+ <p>SingularityOS to niezależny projekt hobbystyczny. Nie jest związany z Microsoft, Apple, IBM ani Lenovo; ich nazwy należą do nich.</p>
+ <p>Zrzuty ekranu powstały w QEMU w trakcie prac, więc szczegóły mogą się różnić od wydania.</p>
+</section>
+<section class="pane" id="search">
+ <h2>Szukaj</h2>
+ <p id="none">Wpisz słowo w polu po lewej i naciśnij OK.</p>
+ <ul id="hits"></ul>
+</section>
+</main>
+</div>
+<footer class="foot"><p><a href="https://github.com/pmache/singularity-updates/releases/latest">Wydania</a><i>|</i><a href="https://github.com/pmache/singularity-updates">GitHub</a><i>|</i><a href="index.html" lang="en">English</a></p><small>© 2026 SingularityOS. <a href="#licences">Licencje i nazwy</a></small></footer>
+<script>
+{
+ const $=s=>document.querySelectorAll(s),panes=[...$('.pane')],q=$('#q')[0],hits=$('#hits')[0],none=$('#none')[0];
+ // Other ids, so that the browser does not scroll past the head of the page.
+ for(const p of panes)p.id='page-'+p.id;
+ const show=()=>{
+  const h=location.hash.slice(1),id=panes.some(p=>p.id==='page-'+h)?h:'welcome';
+  for(const p of panes)p.classList.toggle('on',p.id==='page-'+id);
+  for(const a of $('.side a'))a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ };
+ addEventListener('hashchange',()=>{show();scrollTo(0,0)});
+ $('#find')[0].addEventListener('submit',e=>{
+  e.preventDefault();
+  const w=q.value.trim().toLowerCase();
+  hits.textContent='';
+  if(w)for(const p of panes){
+   const n=document.createTreeWalker(p,4),b=[];while(n.nextNode())if(n.currentNode.data.trim())b.push(n.currentNode.data.trim());
+   const t=b.join(' '),i=t.toLowerCase().indexOf(w),id=p.id.slice(5);
+   if(i<0)continue;if(id==='welcome')continue;if(id==='search')continue;
+   const a=document.createElement('a'),l=document.createElement('li');
+   a.href='#'+id;a.textContent=p.querySelector('h2').textContent;
+   l.append(a,document.createElement('br'),'… '+t.slice(Math.max(0,i-50),i+90).trim()+' …');
+   hits.append(l);
+  }
+  none.textContent=hits.children.length?'Strony ze słowem: '+w:'Nic nie znaleziono. Spróbuj innego słowa.';
+  location.hash='search';scrollTo(0,0);
+ });
+ for(const a of $('.big'))a.addEventListener('click',e=>{
+  e.preventDefault();
+  a.textContent=a.closest('.item').classList.toggle('wide')?'Mniejszy obraz':'Większy obraz';
+ });
+ show();
+}
+</script>
+</body>
+</html>

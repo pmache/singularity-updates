@@ -1,0 +1,139 @@
+/* Measured on pictures of microsoft.com from 2001 and 2002: blue #0097ff, a black strip of 20 px, a left column of 182 px, Verdana 11 px. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{--z:1;zoom:var(--z);display:flex;flex-direction:column;min-height:calc(100vh/var(--z));margin:0;background:#fff;color:#000;font:11px/14px Verdana,"DejaVu Sans",Geneva,sans-serif}
+a{color:#00319c}a:hover{color:#0088ff}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:1px}
+p{margin:0 0 11px}img{display:block;border:0}
+code{font:11px "Courier New",Courier,monospace;overflow-wrap:anywhere}
+i{font-style:normal}.hid{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+
+/* head */
+.head{position:relative;background:#0097ff;height:99px}
+.top{position:absolute;top:0;right:0;left:278px;height:20px;background:#000;display:flex;justify-content:flex-end;align-items:center;padding-right:8px}
+.top::before{content:"";position:absolute;left:-1px;top:0;width:22px;height:20px;background:#0097ff;border-top-right-radius:22px 20px}
+.top a,.bar a{color:#fff;font-weight:bold;text-decoration:none;white-space:nowrap}
+.top a:hover,.bar a:hover{text-decoration:underline}
+.top i,.bar i{color:#fff;font-weight:bold;margin:0 15px}
+.brand{position:absolute;left:10px;top:18px}
+.brand img{transform:skewX(-12deg)}
+.bar{position:absolute;left:10px;bottom:3px}
+
+/* left column */
+.body{flex:1;display:flex;border-top:1px solid #fff}
+.side{flex:0 0 183px;background:#f1f1f1;border-right:1px solid #6498ce;padding-bottom:26px}
+.side form{background:#0097ff;color:#fff;height:75px;padding:5px;position:relative}
+.side label{display:block}
+.side input{display:block;width:150px;height:18px;margin:2px 0 1px;border:1px solid #7f9db9;border-radius:0;padding:1px 3px;background:#fff;color:#000;font:11px Verdana,sans-serif}
+.side button{width:42px;height:15px;margin-left:-4px;padding:0;border:1px solid #666;border-radius:4px;background:#fff;color:#000;font:10px/12px Verdana,sans-serif;cursor:pointer}
+.side h2{margin:0;padding:5px 4px 3px;border-top:1px solid #999;font-size:11px;line-height:14px}
+.side ul{list-style:none;margin:0 0 3px;padding:0}
+.side li a{display:block;padding:3px 4px 3px 9px;color:#000;text-decoration:none}
+.side li a:hover{color:#00319c;text-decoration:underline}
+.side li a[aria-current]{font-weight:bold;color:#00319c}
+main{flex:1;min-width:0}
+.js .pane{display:none}.js .pane.on{display:block}
+
+/* front page */
+.cols{display:flex}
+.mid{flex:1;min-width:0}
+.ad{height:153px;background:url(img/ad.webp) center/cover;display:flex;flex-direction:column}
+.ad>b{background:rgba(255,255,255,.55);font:31px/59px "Franklin Gothic Book","Franklin Gothic Medium",Arial,"Liberation Sans",sans-serif;letter-spacing:-.8px;color:#2a2f91;padding-left:14px}
+.ad>div{height:42px;background:#ffcd00;display:flex;align-items:center;gap:26px}
+.ad>div img{background:#fff;width:50px;height:42px;padding:2px 6px;margin-right:-10px}
+.ad>div a{color:#f03c00;text-decoration:none;font:13px/14px "Franklin Gothic Medium",Arial,"Liberation Sans",sans-serif}
+.ad>div a:hover{text-decoration:underline}
+.story{padding:14px 12px 13px 15px;border-bottom:1px solid #6498ce;overflow:hidden}
+.story:last-child{border:0}
+.story h2{font-size:11px;line-height:14px;margin:0}.story p{margin:0}
+.story img{float:right;width:clamp(176px,36%,300px);height:auto;margin-left:12px;border:1px solid #999}
+.right{flex:0 0 clamp(168px,21%,250px);margin:14px 8px 0 17px;min-width:0}
+.right h2{margin:15px 0 5px;height:14px;padding-left:11px;background:#ccc;color:#39639c;border-top-left-radius:11px 14px;font-size:11px;line-height:14px}
+.right ul,#hits{list-style:none;margin:0;padding:0}
+.right li,#hits li{position:relative;padding-left:11px;margin-bottom:4px}
+.right li::before,#hits li::before{content:"";position:absolute;left:2px;top:5px;width:4px;height:4px;background:#00319c;transform:rotate(45deg)}
+#hits li{margin-bottom:12px}#hits a{font-weight:bold}
+.more{display:block;font-weight:bold;margin:12px 0 0 11px}
+.help{display:flex;align-items:center;gap:5px;border:1px solid #6498ce;border-radius:9px;background:#cae3f6;padding:5px 6px;font-weight:bold}
+.help img{flex:none}
+.upd{margin:22px 0 14px 15px}
+
+/* other pages */
+.pane:not(#page-welcome):not(#welcome){padding:9px 15px 26px}
+.pane>p,.pane>.steps,.item p{max-width:640px}
+.pane>h2{margin:0 0 11px;padding-bottom:5px;border-bottom:1px solid #000;font:bold 19px/22px "Franklin Gothic Medium",Arial,"Liberation Sans",sans-serif}
+.pane h3{margin:15px 0 4px;font-size:11px;line-height:14px;color:#00319c}
+.pack>div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #6498ce}
+.pack>div:last-child{border:0}
+.pack p{margin:0}.pack small{font-size:10px;color:#555}
+.btn{display:block;min-width:84px;padding:1px 7px 2px;background:#0097ff;border:2px solid;border-color:#7fcbff #00319c #00319c #7fcbff;color:#fff;font-weight:bold;text-align:center;text-decoration:none}
+.btn:hover{color:#fff;background:#0070d8}.btn:active{border-color:#00319c #7fcbff #7fcbff #00319c}
+.steps{margin:0 0 11px;padding-left:22px}.steps li{margin-bottom:6px}.steps li::marker{font-weight:bold;color:#00319c}
+.note{border-top:1px solid #999;border-bottom:1px solid #999;padding:6px 0;margin-top:11px}
+.note b{color:#c00}.note b::after{content:":"}
+.go{font-weight:bold}
+.item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #6498ce}
+.item h3{margin-top:0}.item p{margin-bottom:6px}
+.pic{flex:0 0 clamp(240px,36%,380px)}.pic img{width:100%;height:auto;border:1px solid #999}
+.big{display:inline-block;margin-top:3px}
+.item.wide{display:block}.item.wide .pic{margin-bottom:10px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:14px}
+.grid img{width:100%;height:auto;border:1px solid #999}.grid span{display:block;margin-top:3px;font-weight:bold}
+dl{margin:0 0 11px;border-top:1px solid #ccc}
+dl>div{display:flex;border-bottom:1px solid #ccc}
+dt{flex:0 0 150px;background:#f1f1f1;padding:4px 6px;font-weight:bold}
+dd{margin:0;padding:4px 8px}.yes{color:#060}.no{color:#a00}
+
+/* "How it is built": the layers, and the way of a buffer */
+.arch{border:1px solid #999;background:#f1f1f1;padding:10px;max-width:940px}
+.lay{display:flex;align-items:stretch}
+.lay h4{flex:0 0 84px;margin:0;display:flex;align-items:center;font-size:11px}
+.lay ul{flex:1;display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0;min-width:0}
+.lay li{flex:1 1 100px;padding:5px 4px;border:2px solid;border-color:#fff #888 #888 #fff;text-align:center;font-size:10px;line-height:13px}
+.lay li b{display:block;font-size:11px}
+.apps li{background:#ffe98a}.serv li{background:#cae3f6}.driv li{background:#cfe8bd}.hard li{background:#ccc}
+.kern li{background:#00319c;color:#fff;border-color:#6498ce #001a55 #001a55 #6498ce}
+.via{margin:4px 0 4px 84px;text-align:center;color:#444;font-size:10px}
+.via::before,.via::after{content:"\25B2\25BC";margin:0 10px;color:#00319c}
+.ring{display:flex;justify-content:space-between;margin:8px 0;padding:2px 8px;background:#000;color:#fff}
+.lay.kern{margin-bottom:8px}
+.cap{margin-top:5px;color:#444}
+.flow{list-style:none;margin:0 0 9px;padding:0;display:flex;gap:26px;max-width:940px;counter-reset:n}
+.flow li{position:relative;flex:1;padding:6px 8px;background:#cae3f6;border:2px solid;border-color:#fff #888 #888 #fff;outline:1px solid #999;counter-increment:n}
+.flow li b{display:block}.flow li b::before{content:counter(n) ". "}
+.flow li+li::before{content:"\25B6";position:absolute;left:-21px;top:50%;margin-top:-7px;color:#00319c}
+.map{max-width:480px}.map dt{font:11px/14px "Courier New",Courier,monospace}
+
+/* foot */
+.foot{background:#0097ff;color:#fff;padding:3px 4px 6px}
+.foot a{color:#fff}.foot p{margin:0 0 10px;font-weight:bold}.foot p a{text-decoration:none}.foot p i{margin:0 5px}.foot a:hover{text-decoration:underline}
+.foot small{font-size:11px}
+
+/* Bigger monitors: the whole page grows, so that it stays about 1280 of its own pixels wide. */
+@media(min-width:1440px){body{--z:1.125}}
+@media(min-width:1600px){body{--z:1.25}}
+@media(min-width:1900px){body{--z:1.5}}
+@media(min-width:2500px){body{--z:2}}
+@media(min-width:3000px){body{--z:2.5}}
+@media(min-width:3800px){body{--z:3}}
+
+/* phones: the text first, the left column under it */
+@media(max-width:720px){
+ body{font-size:13px;line-height:18px}
+ .head{height:auto}.top{position:relative;left:auto;margin-left:60px;height:30px}.top::before{height:30px;border-top-right-radius:22px 30px}
+ .top i,.bar i{margin:0 7px}
+ .brand{position:static;display:block;padding:8px 12px 16px}
+ .bar{position:static;padding:0 12px 8px;display:flex;flex-wrap:wrap;line-height:28px}.top a{font-size:12px}.bar i{margin:0 6px}
+ .body{flex-direction:column}main{flex:none;width:100%;order:0}.side{order:1;border:0}
+ .side form{height:auto;padding:10px}.side input{width:100%;height:32px;font-size:16px}.side button{width:64px;height:30px;margin:6px 0 0;font-size:13px}
+ .side h2{font-size:13px;padding:10px 12px 4px}.side li a{padding:8px 12px 8px 18px}
+ .cols{display:block}
+ .story h2,.right h2,.pane h3{font-size:13px;line-height:18px}.story img{width:42%;height:auto}
+ .right h2{height:18px}.right{margin:14px 12px}.right li::before,#hits li::before{top:7px}
+ .pane:not(#page-welcome):not(#welcome){padding:12px 12px 24px}
+ .item{display:block}.pic{margin-bottom:10px}.big{display:none}
+ .grid{grid-template-columns:1fr 1fr}dt{flex-basis:38%}
+ .lay{display:block}.lay h4{padding:4px 0;font-size:13px}.via{margin-left:0;font-size:12px}.lay li{flex-basis:44%;font-size:12px;line-height:16px}.lay li b{font-size:12px}
+ .flow{flex-direction:column;gap:22px}.flow li+li::before{content:"\25BC";left:50%;top:-20px;margin:0}
+ .btn{padding:6px 10px}.foot{padding:10px 12px}.foot small{font-size:12px}
+}
