@@ -1,6 +1,6 @@
 # Releases of SingularityOS
 
-The present release is Beta 1 of version 1.0, build 1179, a test version. An installed system gets them by itself: it looks once a day and asks before it installs (Control panel, Updates).
+The present release is Beta 1 of version 1.0, build 1449, a test version. An installed system gets updates by itself: it looks once a day and asks before it installs (Control panel, Updates).
 For the first start there is an image for a USB stick.
 
 | File | What it is |
@@ -20,6 +20,7 @@ For the first start there is an image for a USB stick.
 | `workshop.zip`, `sources-workshop.tar.xz` | package: Workshop, programs in C and Pascal, and the sources of its C compiler |
 | `pascal.zip`, `sources-pascal.tar.xz` | package: the compiler Free Pascal for the Workshop, and its sources (GPL) |
 | `emx.zip`, `sources-emx.tar.xz` | package: libraries of emx 0.9d for programs of OS/2, and their sources |
+| `addons.zip`, `sources-addons.tar.xz` | package: the Beta 1 Additional Pack, ten programs and games to choose from, and their sources (GPL, LGPL, MIT) |
 | `doom.zip`, `sources-doom.tar.xz` | package: Doom with the levels of Freedoom, and its sources (GPL) |
 | `singularity-sdk-3.tar.gz` | SDK for programs of your own (MIT) |
 
